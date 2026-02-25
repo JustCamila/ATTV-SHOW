@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuackShow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Bem vindo(a)!</h1>
+        <h2>Aqui você pode realizar a compra de ingresso do melhor Show da America Latina! </h2>
+        <h3> THE QUACK SHOW!!</h3>
+        <img src="festa.jpg" alt="Imagem dj quack">
+    </header>
+    <main>
+        <!--TABELA-->
+        <section>
+            <h2>Acompanhe aqui o cronograma do show!</h2>
+            <table>
+                <tr>
+                    <td>Abertura</td>
+                    <td>26/02/2026</td>
+                    <td>15:00</td>
+                </tr>
+                <tr>
+                    <td>DJ Quack: <br> Quebrando a mesa</td>
+                    <td>27/02/2026</td>
+                    <td>20:00</td>
+                </tr>
+                <tr>
+                    <td>Open Bar: <br> The end </td>
+                    <td>28/02/2026</td>
+                    <td>22:00</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Compre aqui seu ingresso!</h2>
+
+            <form>
+                <p>NOME:</p>
+                <input type="text" id="nome" name="nome" placeholder="Digite sua nome completo"> <br>
+                <p>EMAIL:</p>
+                <input type="text" id="email" name="email" placeholder="Digite seu email"> <br>
+                <p>TELEFONE:</p>
+                <input type="text" id="telefone" name="telefone" placeholder="Digite seu telefone"> <br>
+
+            </form>
+
+
+        </section>
+
+        <section>
+            <h2>Selecione o tipo de ingresso:</h2>
+            <form>
+                <input type="radio" value="PISTA" id="tipo1" name="ingresso">
+                <label for="ingresso">PISTA</label> <br>
+                <input type="radio" value="VIP" id="tipo2" name="ingresso">
+                <label for="ingresso">VIP</label> <br>
+                <input type="radio" value="CAMAROTE" id="tipo3" name="ingresso">
+                <label for="ingresso">CAMAROTE</label> <br>
+            </form>
+
+        </section>
+        <section>
+
+            <form>
+                <input type="checkbox" id="e-mail" name="e-mail" value="Deseja receber atualizações por Email?">
+                <label for="email">Receber atualizações por Email</label>
+            </form>
+
+        </section>
+
+        <section>
+
+            <button type="submit" class="botao-enviar">Enviar Pedido</button>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
